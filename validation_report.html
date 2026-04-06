@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RQB Validation Report</title>
+<style>
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  max-width: 1000px;
+  margin: 2em auto;
+  padding: 0 1em;
+  color: #222;
+  line-height: 1.5;
+}
+h1 { border-bottom: 2px solid #2E86AB; padding-bottom: 0.3em; }
+h2 { color: #2E86AB; margin-top: 2em; }
+h3 { color: #444; margin-top: 1.5em; border-left: 3px solid #ccc; padding-left: 0.5em; }
+table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.88em; }
+th, td { border: 1px solid #ccc; padding: 0.4em 0.6em; text-align: left; }
+th { background: #f0f6fa; font-weight: 600; }
+.meta { color: #666; font-size: 0.9em; }
+.desc { color: #555; font-style: italic; margin: 0.3em 0 0.8em; }
+.commentary {
+  background: #f8f9fa;
+  padding: 0.6em 0.8em;
+  border-left: 3px solid #2E86AB;
+  margin: 0.5em 0 1.5em;
+  font-size: 0.9em;
+}
+.skipped {
+  color: #856404;
+  background: #fff3cd;
+  padding: 0.5em 0.8em;
+  border-left: 3px solid #ffc107;
+  margin: 0.5em 0 1.5em;
+}
+</style>
+</head>
+<body>
+
+<h1>RQB Validation Report</h1>
+<p class="meta">Generated 2026-03-30 11:29:37 UTC</p>
+
+<h2>Summary</h2>
+<table><thead><tr><th>Dataset</th><th>Method</th><th>n</th><th>d</th><th>Trust.</th><th>Cont.</th><th>kNN Pres.</th><th>Shepard</th><th>Stress</th><th>Silhouette</th></tr></thead><tbody><tr><td>Swiss Roll</td><td>PCA</td><td>2000</td><td>3</td><td style="background-color:#d4edda">0.9401</td><td style="background-color:#d4edda">0.9816</td><td style="background-color:#f8d7da">0.2054</td><td style="background-color:#d4edda">0.8519</td><td style="background-color:#fff3cd">0.2599</td><td style="background-color:#fff3cd">0.3433</td></tr><tr><td>Swiss Roll</td><td>t-SNE</td><td>2000</td><td>3</td><td style="background-color:#d4edda">0.9995</td><td style="background-color:#d4edda">0.9965</td><td style="background-color:#fff3cd">0.7596</td><td style="background-color:#f8d7da">0.3939</td><td style="background-color:#f8d7da">2.2119</td><td style="background-color:#fff3cd">0.3790</td></tr><tr><td>Swiss Roll</td><td>Random</td><td>2000</td><td>3</td><td style="background-color:#f8d7da">-0.0003</td><td style="background-color:#f8d7da">-0.0022</td><td style="background-color:#f8d7da">0.0024</td><td style="background-color:#f8d7da">-0.0136</td><td style="background-color:#f8d7da">0.8995</td><td style="background-color:#f8d7da">-0.0277</td></tr><tr><td>Concentric Circles</td><td>PCA</td><td>1500</td><td>10</td><td style="background-color:#fff3cd">0.6769</td><td style="background-color:#d4edda">0.8747</td><td style="background-color:#f8d7da">0.0433</td><td style="background-color:#fff3cd">0.7810</td><td style="background-color:#fff3cd">0.4013</td><td style="background-color:#fff3cd">0.1125</td></tr><tr><td>Concentric Circles</td><td>t-SNE</td><td>1500</td><td>10</td><td style="background-color:#d4edda">0.8894</td><td style="background-color:#d4edda">0.8529</td><td style="background-color:#f8d7da">0.2393</td><td style="background-color:#fff3cd">0.7107</td><td style="background-color:#f8d7da">22.1062</td><td style="background-color:#fff3cd">0.0743</td></tr><tr><td>Concentric Circles</td><td>Random</td><td>1500</td><td>10</td><td style="background-color:#f8d7da">0.0127</td><td style="background-color:#f8d7da">0.0171</td><td style="background-color:#f8d7da">0.0032</td><td style="background-color:#f8d7da">0.0048</td><td style="background-color:#f8d7da">0.6304</td><td style="background-color:#f8d7da">-0.0001</td></tr><tr><td>Clustered Gaussians</td><td>PCA</td><td>2000</td><td>20</td><td style="background-color:#d4edda">0.8774</td><td style="background-color:#d4edda">0.9060</td><td style="background-color:#f8d7da">0.0385</td><td style="background-color:#d4edda">0.8962</td><td style="background-color:#fff3cd">0.3367</td><td style="background-color:#d4edda">0.7917</td></tr><tr><td>Clustered Gaussians</td><td>t-SNE</td><td>2000</td><td>20</td><td style="background-color:#d4edda">0.9427</td><td style="background-color:#d4edda">0.9310</td><td style="background-color:#f8d7da">0.1950</td><td style="background-color:#fff3cd">0.6887</td><td style="background-color:#fff3cd">0.4203</td><td style="background-color:#d4edda">0.8068</td></tr><tr><td>Clustered Gaussians</td><td>Random</td><td>2000</td><td>20</td><td style="background-color:#f8d7da">0.0005</td><td style="background-color:#f8d7da">0.0147</td><td style="background-color:#f8d7da">0.0027</td><td style="background-color:#f8d7da">-0.0150</td><td style="background-color:#f8d7da">0.9533</td><td style="background-color:#f8d7da">-0.0298</td></tr><tr><td>MNIST Digits</td><td>PCA</td><td>5000</td><td>784</td><td style="background-color:#f8d7da">0.4751</td><td style="background-color:#d4edda">0.8430</td><td style="background-color:#f8d7da">0.0257</td><td style="background-color:#f8d7da">0.4899</td><td style="background-color:#f8d7da">0.6470</td><td style="background-color:#fff3cd">0.0103</td></tr><tr><td>MNIST Digits</td><td>t-SNE</td><td>5000</td><td>784</td><td style="background-color:#d4edda">0.9596</td><td style="background-color:#d4edda">0.9275</td><td style="background-color:#f8d7da">0.3005</td><td style="background-color:#f8d7da">0.4142</td><td style="background-color:#f8d7da">0.9764</td><td style="background-color:#fff3cd">0.3196</td></tr><tr><td>MNIST Digits</td><td>Random</td><td>5000</td><td>784</td><td style="background-color:#f8d7da">-0.0009</td><td style="background-color:#f8d7da">0.0016</td><td style="background-color:#f8d7da">0.0010</td><td style="background-color:#f8d7da">0.0034</td><td style="background-color:#f8d7da">0.9993</td><td style="background-color:#f8d7da">-0.0336</td></tr><tr><td>Random Baseline</td><td>PCA</td><td>2000</td><td>50</td><td style="background-color:#f8d7da">0.1641</td><td style="background-color:#f8d7da">0.3733</td><td style="background-color:#f8d7da">0.0060</td><td style="background-color:#f8d7da">0.2155</td><td style="background-color:#f8d7da">0.8025</td><td>&mdash;</td></tr><tr><td>Random Baseline</td><td>t-SNE</td><td>2000</td><td>50</td><td style="background-color:#f8d7da">0.4735</td><td style="background-color:#f8d7da">0.4511</td><td style="background-color:#f8d7da">0.1055</td><td style="background-color:#f8d7da">0.2228</td><td style="background-color:#f8d7da">1.5738</td><td>&mdash;</td></tr><tr><td>Random Baseline</td><td>Random</td><td>2000</td><td>50</td><td style="background-color:#f8d7da">0.0020</td><td style="background-color:#f8d7da">0.0198</td><td style="background-color:#f8d7da">0.0029</td><td style="background-color:#f8d7da">0.0031</td><td style="background-color:#f8d7da">0.8288</td><td>&mdash;</td></tr></tbody></table>
+
+<h2>Per-Dataset Results</h2>
+<h3>Swiss Roll</h3>
+<p class="desc">3D manifold embedded in 3D. PCA should fail to unroll it. A good nonlinear method should succeed.</p>
+<table><thead><tr><th>Method</th><th>n</th><th>d</th><th>Trust.</th><th>Cont.</th><th>kNN Pres.</th><th>Shepard</th><th>Stress</th><th>Silhouette</th></tr></thead><tbody><tr><td>PCA</td><td>2000</td><td>3</td><td style="background-color:#d4edda">0.9401</td><td style="background-color:#d4edda">0.9816</td><td style="background-color:#f8d7da">0.2054</td><td style="background-color:#d4edda">0.8519</td><td style="background-color:#fff3cd">0.2599</td><td style="background-color:#fff3cd">0.3433</td></tr><tr><td>t-SNE</td><td>2000</td><td>3</td><td style="background-color:#d4edda">0.9995</td><td style="background-color:#d4edda">0.9965</td><td style="background-color:#fff3cd">0.7596</td><td style="background-color:#f8d7da">0.3939</td><td style="background-color:#f8d7da">2.2119</td><td style="background-color:#fff3cd">0.3790</td></tr><tr><td>Random</td><td>2000</td><td>3</td><td style="background-color:#f8d7da">-0.0003</td><td style="background-color:#f8d7da">-0.0022</td><td style="background-color:#f8d7da">0.0024</td><td style="background-color:#f8d7da">-0.0136</td><td style="background-color:#f8d7da">0.8995</td><td style="background-color:#f8d7da">-0.0277</td></tr></tbody></table>
+<p class="commentary"><strong>t-SNE</strong> scored highest on trustworthiness (1.000). <strong>PCA</strong> scored highest on Shepard goodness (0.852). The random baseline scored lower than the best real method on trustworthiness (-0.000 vs 1.000), as expected.</p>
+
+<h3>Concentric Circles</h3>
+<p class="desc">Two concentric circles in 2D, embedded in 10D by appending 8 Gaussian noise dimensions (std=0.3). Tests separation of non-linearly-separable structure.</p>
+<table><thead><tr><th>Method</th><th>n</th><th>d</th><th>Trust.</th><th>Cont.</th><th>kNN Pres.</th><th>Shepard</th><th>Stress</th><th>Silhouette</th></tr></thead><tbody><tr><td>PCA</td><td>1500</td><td>10</td><td style="background-color:#fff3cd">0.6769</td><td style="background-color:#d4edda">0.8747</td><td style="background-color:#f8d7da">0.0433</td><td style="background-color:#fff3cd">0.7810</td><td style="background-color:#fff3cd">0.4013</td><td style="background-color:#fff3cd">0.1125</td></tr><tr><td>t-SNE</td><td>1500</td><td>10</td><td style="background-color:#d4edda">0.8894</td><td style="background-color:#d4edda">0.8529</td><td style="background-color:#f8d7da">0.2393</td><td style="background-color:#fff3cd">0.7107</td><td style="background-color:#f8d7da">22.1062</td><td style="background-color:#fff3cd">0.0743</td></tr><tr><td>Random</td><td>1500</td><td>10</td><td style="background-color:#f8d7da">0.0127</td><td style="background-color:#f8d7da">0.0171</td><td style="background-color:#f8d7da">0.0032</td><td style="background-color:#f8d7da">0.0048</td><td style="background-color:#f8d7da">0.6304</td><td style="background-color:#f8d7da">-0.0001</td></tr></tbody></table>
+<p class="commentary"><strong>t-SNE</strong> scored highest on trustworthiness (0.889). <strong>PCA</strong> scored highest on Shepard goodness (0.781). The random baseline scored lower than the best real method on trustworthiness (0.013 vs 0.889), as expected.</p>
+
+<h3>Clustered Gaussians</h3>
+<p class="desc">6 Gaussian clusters in 20D. Well-separated. Both PCA and t-SNE should perform reasonably.</p>
+<table><thead><tr><th>Method</th><th>n</th><th>d</th><th>Trust.</th><th>Cont.</th><th>kNN Pres.</th><th>Shepard</th><th>Stress</th><th>Silhouette</th></tr></thead><tbody><tr><td>PCA</td><td>2000</td><td>20</td><td style="background-color:#d4edda">0.8774</td><td style="background-color:#d4edda">0.9060</td><td style="background-color:#f8d7da">0.0385</td><td style="background-color:#d4edda">0.8962</td><td style="background-color:#fff3cd">0.3367</td><td style="background-color:#d4edda">0.7917</td></tr><tr><td>t-SNE</td><td>2000</td><td>20</td><td style="background-color:#d4edda">0.9427</td><td style="background-color:#d4edda">0.9310</td><td style="background-color:#f8d7da">0.1950</td><td style="background-color:#fff3cd">0.6887</td><td style="background-color:#fff3cd">0.4203</td><td style="background-color:#d4edda">0.8068</td></tr><tr><td>Random</td><td>2000</td><td>20</td><td style="background-color:#f8d7da">0.0005</td><td style="background-color:#f8d7da">0.0147</td><td style="background-color:#f8d7da">0.0027</td><td style="background-color:#f8d7da">-0.0150</td><td style="background-color:#f8d7da">0.9533</td><td style="background-color:#f8d7da">-0.0298</td></tr></tbody></table>
+<p class="commentary"><strong>t-SNE</strong> scored highest on trustworthiness (0.943). <strong>PCA</strong> scored highest on Shepard goodness (0.896). The random baseline scored lower than the best real method on trustworthiness (0.001 vs 0.943), as expected.</p>
+
+<h3>MNIST Digits</h3>
+<p class="desc">5,000 handwritten digit images, 784 dimensions, 10 classes. The standard benchmark for dimensionality reduction.</p>
+<table><thead><tr><th>Method</th><th>n</th><th>d</th><th>Trust.</th><th>Cont.</th><th>kNN Pres.</th><th>Shepard</th><th>Stress</th><th>Silhouette</th></tr></thead><tbody><tr><td>PCA</td><td>5000</td><td>784</td><td style="background-color:#f8d7da">0.4751</td><td style="background-color:#d4edda">0.8430</td><td style="background-color:#f8d7da">0.0257</td><td style="background-color:#f8d7da">0.4899</td><td style="background-color:#f8d7da">0.6470</td><td style="background-color:#fff3cd">0.0103</td></tr><tr><td>t-SNE</td><td>5000</td><td>784</td><td style="background-color:#d4edda">0.9596</td><td style="background-color:#d4edda">0.9275</td><td style="background-color:#f8d7da">0.3005</td><td style="background-color:#f8d7da">0.4142</td><td style="background-color:#f8d7da">0.9764</td><td style="background-color:#fff3cd">0.3196</td></tr><tr><td>Random</td><td>5000</td><td>784</td><td style="background-color:#f8d7da">-0.0009</td><td style="background-color:#f8d7da">0.0016</td><td style="background-color:#f8d7da">0.0010</td><td style="background-color:#f8d7da">0.0034</td><td style="background-color:#f8d7da">0.9993</td><td style="background-color:#f8d7da">-0.0336</td></tr></tbody></table>
+<p class="commentary"><strong>t-SNE</strong> scored highest on trustworthiness (0.960). <strong>PCA</strong> scored highest on Shepard goodness (0.490). The random baseline scored lower than the best real method on trustworthiness (-0.001 vs 0.960), as expected.</p>
+
+<h3>Random Baseline</h3>
+<p class="desc">Random Gaussian data in 50D. No structure. All methods should produce low quality scores.</p>
+<table><thead><tr><th>Method</th><th>n</th><th>d</th><th>Trust.</th><th>Cont.</th><th>kNN Pres.</th><th>Shepard</th><th>Stress</th><th>Silhouette</th></tr></thead><tbody><tr><td>PCA</td><td>2000</td><td>50</td><td style="background-color:#f8d7da">0.1641</td><td style="background-color:#f8d7da">0.3733</td><td style="background-color:#f8d7da">0.0060</td><td style="background-color:#f8d7da">0.2155</td><td style="background-color:#f8d7da">0.8025</td><td>&mdash;</td></tr><tr><td>t-SNE</td><td>2000</td><td>50</td><td style="background-color:#f8d7da">0.4735</td><td style="background-color:#f8d7da">0.4511</td><td style="background-color:#f8d7da">0.1055</td><td style="background-color:#f8d7da">0.2228</td><td style="background-color:#f8d7da">1.5738</td><td>&mdash;</td></tr><tr><td>Random</td><td>2000</td><td>50</td><td style="background-color:#f8d7da">0.0020</td><td style="background-color:#f8d7da">0.0198</td><td style="background-color:#f8d7da">0.0029</td><td style="background-color:#f8d7da">0.0031</td><td style="background-color:#f8d7da">0.8288</td><td>&mdash;</td></tr></tbody></table>
+<p class="commentary"><strong>t-SNE</strong> scored highest on trustworthiness (0.474). <strong>t-SNE</strong> scored highest on Shepard goodness (0.223). The random baseline scored lower than the best real method on trustworthiness (0.002 vs 0.474), as expected.</p>
+
+
+<h2>Observations</h2>
+
+<p>The following properties are expected from a correctly-functioning metric suite:</p>
+<ul>
+  <li>The <strong>random baseline</strong> (RM-03) should score lowest on every metric
+  for every structured dataset. If it does not, something is wrong with the metric
+  or the data.</li>
+  <li><strong>PCA</strong> should outperform the random baseline on all structured datasets.
+  <strong>t-SNE</strong> should outperform PCA on the Swiss Roll and Concentric Circles
+  datasets, where the relevant structure is nonlinear and PCA cannot capture it.</li>
+  <li>On <strong>Clustered Gaussians</strong>, both PCA and t-SNE should score well &mdash;
+  this dataset is intentionally easy and serves as a baseline sanity check.</li>
+  <li><strong>MNIST</strong> is the hardest test. Published t-SNE trustworthiness at k=10
+  on 5,000-point MNIST subsets typically falls in the 0.85&ndash;0.95 range. PCA on MNIST
+  typically scores lower on local metrics (trustworthiness, continuity) but higher on
+  global metrics (Shepard goodness).</li>
+  <li>The <strong>random data baseline</strong> (DS-05) has no structure. All methods should
+  produce low quality scores regardless of which method is used. A method scoring well on
+  structureless data is a sign of a degenerate result.</li>
+</ul>
+
+
+</body>
+</html>

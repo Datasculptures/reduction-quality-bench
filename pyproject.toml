@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rqb"
+version = "0.1.0"
+description = "Reduction Quality Bench -- quality reports for dimensionality reduction."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "datasculptures"}]
+keywords = ["dimensionality-reduction", "umap", "tsne", "pca", "benchmark"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Typing :: Typed",
+]
+dependencies = [
+    "numpy>=1.24.0,<3.0.0",
+    "scipy>=1.10.0,<2.0.0",
+    "scikit-learn>=1.2.0,<2.0.0",
+    "matplotlib>=3.7.0,<4.0.0",
+    "jinja2>=3.1.0,<4.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0,<9.0.0",
+    "pytest-cov>=4.1.0,<6.0.0",
+    "mypy>=1.5.0,<2.0.0",
+    "ruff>=0.1.0,<1.0.0",
+]
+
+[project.scripts]
+rqb = "rqb.cli:main"
+
+[project.urls]
+Repository = "https://github.com/datasculptures/rqb"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E","W","F","I","N","UP","B","S","T20","SIM","TCH","RUF"]
+ignore = ["T201","S101"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101","S311","TCH003"]
+"src/rqb/cli.py" = ["T201"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+
+[[tool.mypy.overrides]]
+module = ["sklearn.*","scipy.*","matplotlib.*","jinja2.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=rqb --cov-report=term-missing --strict-markers"
+markers = ["slow: marks tests as slow"]
